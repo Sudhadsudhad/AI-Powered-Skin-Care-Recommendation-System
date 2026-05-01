@@ -1,0 +1,13 @@
+{
+  "name": "DermAI: Skin Care Recommendation System",
+  "description": "An AI-powered full-stack application that analyzes skin type from images and provides personalized skincare routines, product recommendations, and weather-based tips.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": [
+    "AI Skin Analysis",
+    "Product Recommendations",
+    "Personalized Routines",
+    "Skincare Chatbot"
+  ]
+}
